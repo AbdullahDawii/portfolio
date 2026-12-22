@@ -24,7 +24,7 @@ jobs:
       seo: ${{ steps.lh.outputs.seo }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Validate HTML
         run: npx --yes html-validate@8 index.html
@@ -63,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Write CI status into footer
         env:
