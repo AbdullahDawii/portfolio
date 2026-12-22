@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <title>Abdullah Ahmed Dawy — DevOps Engineer CV</title>
 <style>
-  @page { size: A4; margin: 12mm 14mm; }
-  body { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.3; color: #000; margin: 0; }
+  @page { size: A4; margin: 10mm 13mm; }
+  body { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.27; color: #000; margin: 0; }
   a { color: #1155cc; }
   .name { font-family: "Times New Roman", "Liberation Serif", Times, serif; font-size: 22pt; text-align: center; margin: 0 0 4px; font-weight: normal; }
   .contact { text-align: center; font-size: 8.8pt; padding-bottom: 5px; border-bottom: 1.5px solid #000; }
@@ -42,12 +42,15 @@
   <li>Monitoring: Prometheus, Grafana, Loki, VPA/Goldilocks, Zabbix, Nagios</li>
   <li>Virtualization: Proxmox, Vagrant, VirtualBox</li>
   <li>Databases: PostgreSQL, MySQL, Redis, with backup automation</li>
-  <li>CI/CD and automation: Git, Jenkins, Docker, Helm, Azure DevOps, Argo CD (GitOps)</li>
+  <li>CI/CD and automation: Git, Jenkins (Groovy pipelines), YAML, Docker, Helm, Azure DevOps, Argo CD (GitOps)</li>
   <li>Incident handling and support: L1 tickets, SLA adherence, troubleshooting</li>
   <li>Containers and Kubernetes: AKS, k3s, Docker, Podman, CRI-O, MetalLB</li>
   <li>Security: Trivy, Kaspersky, SanerNow patch management</li>
   <li>Helm and release engineering: Helm charts, helmfile, per-environment values, feature flags</li>
   <li>Platform services: HashiCorp Vault, Keycloak, APISIX, NATS JetStream</li>
+  <li>Infrastructure as Code: Terraform (Azure, Helm, Keycloak providers)</li>
+  <li>AI-assisted operations: Claude Code for troubleshooting, reviews, and runbooks</li>
+  <li>Networking: Ingress, APISIX gateway, MetalLB, DNS, Cloudflare, TLS</li>
 </ul>
 </section>
 
@@ -57,11 +60,11 @@
 <div class="job-head"><span>Contellect Technologies Inc.</span><span>Nov 2026 – Present</span></div>
 <div class="job-title">Mid-Level DevOps Engineer</div>
 <ul>
-  <li><b>Helm Chart Ownership:</b> Maintain the platform's Helm chart for a multi-service microservices product (templates, per-environment values, and feature flags), deployed to Dev, QC, and Prod with helmfile.</li>
+  <li><b>Helm Chart Ownership:</b> Maintain the platform's Helm chart for a multi-service microservices product (templates, per-environment values, and feature flags), deployed to Dev, QC, and Prod with helmfile; rolled out upgrades across 20 services through small, reviewable chart PRs.</li>
   <li><b>Chart Engineering:</b> Put optional components behind enabled flags, added resource tiers in chart values sized from real usage (VPA/Goldilocks), and shipped Grafana dashboards as code through a sidecar.</li>
   <li><b>Secure Releases:</b> Removed credentials from chart values and moved them to HashiCorp Vault, so every release is secret-free and fully reviewable in Git.</li>
-  <li><b>Release Flow:</b> Rolled out version upgrades across 20 services through small, reviewable chart PRs, catching render bugs before they reached production.</li>
-  <li><b>Platform Builds:</b> Rebuilt the Dev cluster and stood up a new QC environment from scratch with Helm: k3s, MetalLB, APISIX, Keycloak, NATS JetStream, Loki, and Prometheus.</li>
+  <li><b>Incident Response:</b> Resolved environment-wide incidents end to end (Loki and NATS JetStream disks filling up, an expired registry token stopping Prometheus), then fixed root causes with retention limits and runbooks.</li>
+  <li><b>Platform Builds:</b> Rebuilt the Dev cluster and stood up a new QC environment from scratch with Helm: k3s, MetalLB, APISIX, Keycloak, NATS JetStream, Loki, and Prometheus; ran Terraform plans and applies for Azure networking, identities, and Helm releases.</li>
 </ul>
 
 <div class="job-head"><span>Incube</span><span>Jan 2025 – Oct 2026</span></div>
@@ -108,9 +111,11 @@
 <section>
 <h2>TECHNICAL SKILLS</h2>
 <ul>
-  <li><b>Linux and Scripting:</b> Ubuntu, CentOS, Bash, Nginx, Vagrant, Proxmox</li>
+  <li><b>Linux and Scripting:</b> Ubuntu, CentOS, Bash, Python, Nginx, Vagrant, Proxmox; Windows endpoints (Kaspersky)</li>
   <li><b>Monitoring:</b> Prometheus, Grafana, Loki, BlackBox Exporter, Zabbix, Nagios, BMC TrueSight, PagerDuty, Robusta</li>
-  <li><b>CI/CD and Version Control:</b> Jenkins, Azure DevOps, Git, Argo CD (GitOps)</li>
+  <li><b>CI/CD and Version Control:</b> Jenkins (Groovy), Azure DevOps, GitHub Actions, Bitbucket, Git, Argo CD (GitOps)</li>
+  <li><b>Infrastructure as Code:</b> Terraform</li>
+  <li><b>AI Tooling:</b> Claude Code (cluster troubleshooting, PR and config review, runbook writing)</li>
   <li><b>Kubernetes and Containers:</b> AKS, Kubernetes, Helm, Docker, Podman, Docker Compose, CRI-O</li>
   <li><b>Databases and Security:</b> PostgreSQL, Redis, MySQL, pgAdmin, Trivy, Kaspersky, SanerNow</li>
   <li><b>Cloud:</b> Azure, AKS, Azure File Share, Logic Apps, Azure Monitor, Azure Cost Management</li>
