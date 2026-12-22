@@ -4,121 +4,152 @@
 <meta charset="utf-8">
 <title>Abdullah Ahmed Dawy — DevOps Engineer CV</title>
 <style>
-  @page { size: A4; margin: 14mm 15mm; }
-  * { box-sizing: border-box; }
-  body { font: 10.2pt/1.42 "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #1d2433; margin: 0; }
-  a { color: #0b5cad; text-decoration: none; }
-  header { text-align: center; border-bottom: 2px solid #0b5cad; padding-bottom: 8px; margin-bottom: 10px; }
-  h1 { font-size: 20pt; margin: 0; letter-spacing: .5px; }
-  .role { font-size: 11pt; font-weight: 600; color: #0b5cad; letter-spacing: 2px; margin-top: 2px; }
-  .contact { font-size: 9.2pt; color: #4a5568; margin-top: 4px; }
-  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1.5px; color: #0b5cad;
-       border-bottom: 1px solid #cbd5e0; padding-bottom: 2px; margin: 12px 0 6px; }
-  p { margin: 0 0 4px; }
-  .job { margin-bottom: 8px; break-inside: avoid; }
-  .job-head { display: flex; justify-content: space-between; font-weight: 700; }
-  .job-head span:last-child { font-weight: 400; color: #4a5568; white-space: nowrap; }
-  .job-title { font-style: italic; color: #4a5568; margin-bottom: 2px; }
-  ul { margin: 2px 0 0; padding-left: 16px; }
-  li { margin-bottom: 2px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 20px; }
-  .grid div b { color: #1d2433; }
-  .highlight { background: #f0f6fd; border-left: 3px solid #0b5cad; padding: 6px 10px; }
+  @page { size: A4; margin: 12mm 14mm; }
+  body { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.3; color: #000; margin: 0; }
+  a { color: #1155cc; }
+  .name { font-family: "Times New Roman", "Liberation Serif", Times, serif; font-size: 22pt; text-align: center; margin: 0 0 4px; font-weight: normal; }
+  .contact { text-align: center; font-size: 8.8pt; padding-bottom: 5px; border-bottom: 1.5px solid #000; }
+  h2 { font-family: "Times New Roman", "Liberation Serif", Times, serif; font-weight: normal; font-size: 12pt; text-align: center; margin: 6px 0 4px; }
+  section { border-bottom: 1px solid #aaa; padding-bottom: 5px; }
+  section:last-child { border-bottom: none; }
+  p { margin: 0; text-align: justify; }
+  ul { margin: 2px 0 4px; padding-left: 0; list-style: none; }
+  li { text-align: justify; margin-bottom: 1.5px; position: relative; padding-left: 12px; }
+  li::before { content: "\2022"; position: absolute; left: 1px; font-size: 1.1em; line-height: 1.2; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; padding-left: 0; }
+  .cols li { text-align: left; }
+  .job-head { display: flex; justify-content: space-between; font-weight: bold; margin-top: 4px; }
+  .job-title { font-weight: bold; }
+  .page-break { break-before: page; }
 </style>
 </head>
 <body>
 
-<header>
-  <h1>Abdullah Ahmed Dawy</h1>
-  <div class="role">DEVOPS ENGINEER</div>
-  <div class="contact">
-    Cairo, Egypt · +20 114 356 7378 · <a href="mailto:thabetabdullah73@gmail.com">thabetabdullah73@gmail.com</a> ·
-    <a href="https://www.linkedin.com/in/abdullah-dawy-2159661b1/">LinkedIn</a> ·
-    <a href="https://github.com/AbdullahDawii">GitHub</a> ·
-    <a href="https://abdullahdawii.github.io/portfolio/">Portfolio</a>
-  </div>
-</header>
+<div class="name">Abdullah Ahmed Dawy</div>
+<div class="contact">Cairo, Egypt | +20 114 3567378 | Thabetabdullah73@gmail.com |
+  <a href="https://www.linkedin.com/in/abdullah-dawy-2159661b1/">LinkedIn</a> |
+  <a href="https://github.com/AbdullahDawii">GitHub</a></div>
 
-<h2>Summary</h2>
-<p>DevOps Engineer with 5 years in IT, grown from 24/7 Linux operations into Kubernetes platform engineering.
-Owns the <b>Helm chart</b> and multi-environment releases (Dev / QC / Prod) of a microservices platform at Contellect,
-with <b>helmfile</b>, <b>HashiCorp Vault</b> and Git-reviewed changes. Previously ran AKS clusters at Incube with Jenkins,
-Helm and Prometheus / Grafana / Loki. AZ-104 certified.</p>
+<section>
+<h2>DEVOPS ENGINEER</h2>
+<p>DevOps Engineer with 5 years of IT experience, grounded in Linux server administration and extended into Kubernetes (AKS), CI/CD, and cloud-native operations on Azure. Runs AKS clusters at Incube, deploying 10 to 30 workloads through Jenkins and Helm pipelines across 3 environments (Dev/Staging/Prod), and operates Prometheus, Grafana, and Loki monitoring with alerting. Hands-on with server management, virtualization (Proxmox, Vagrant, VirtualBox), backups, and security, with a background in 24/7 Linux operations and ticket-based support with SLA adherence. Contributes to NextGen, an open-source cloud-native enterprise platform on Azure. AZ-104 certified.</p>
+</section>
 
-<h2>Professional Experience</h2>
+<section>
+<h2>KEY COMPETENCIES</h2>
+<ul class="cols">
+  <li>Linux administration and Bash scripting: Ubuntu, CentOS, 24/7 servers</li>
+  <li>Monitoring: Prometheus, Grafana, Loki, VPA/Goldilocks, Zabbix, Nagios</li>
+  <li>Virtualization: Proxmox, Vagrant, VirtualBox</li>
+  <li>Databases: PostgreSQL, MySQL, Redis, with backup automation</li>
+  <li>CI/CD and automation: Git, Jenkins, Docker, Helm, Azure DevOps, Argo CD (GitOps)</li>
+  <li>Incident handling and support: L1 tickets, SLA adherence, troubleshooting</li>
+  <li>Containers and Kubernetes: AKS, k3s, Docker, Podman, CRI-O, MetalLB</li>
+  <li>Security: Trivy, Kaspersky, SanerNow patch management</li>
+  <li>Helm and release engineering: Helm charts, helmfile, per-environment values, feature flags</li>
+  <li>Platform services: HashiCorp Vault, Keycloak, APISIX, NATS JetStream</li>
+</ul>
+</section>
 
-<div class="job highlight">
-  <div class="job-head"><span>Contellect</span><span>Nov 2026 – Present</span></div>
-  <div class="job-title">Mid-Level DevOps Engineer</div>
-  <ul>
-    <li><b>Helm chart ownership:</b> Maintain the platform's Helm chart for a multi-service microservices product — templates, per-environment values and feature flags — deployed to Dev, QC and Prod with helmfile.</li>
-    <li><b>Chart engineering:</b> Put optional components behind <code>enabled</code> flags, added resource tiers in chart values sized from real usage (VPA / Goldilocks), and shipped Grafana dashboards as code through a sidecar.</li>
-    <li><b>Secure releases:</b> Removed credentials from chart values and moved them to HashiCorp Vault, so every release is secret-free and fully reviewable in Git.</li>
-    <li><b>Release flow:</b> Rolled out version upgrades across 20 services through small, reviewable chart PRs, catching render bugs before they reached production.</li>
-    <li><b>Platform builds:</b> Rebuilt the Dev cluster and stood up a new QC environment from scratch with Helm — k3s, MetalLB, APISIX, Keycloak, NATS JetStream, Loki and Prometheus.</li>
-  </ul>
-</div>
+<section>
+<h2>PROFESSIONAL EXPERIENCE</h2>
 
-<div class="job">
-  <div class="job-head"><span>Incube</span><span>Jan 2025 – Oct 2026</span></div>
-  <div class="job-title">DevOps Engineer</div>
-  <ul>
-    <li><b>Infrastructure and orchestration:</b> Managed AKS clusters running 10 to 30 Docker-based workloads, handling pod troubleshooting and resource scaling.</li>
-    <li><b>CI/CD:</b> Maintained 5–8 stage Jenkins pipelines deploying with Helm to Dev / Staging / Prod, with Trivy image scanning.</li>
-    <li><b>Observability:</b> Operated Prometheus, Grafana and Loki with Slack alerting, log analysis and BlackBox exporter probing.</li>
-    <li><b>Storage and backup:</b> Deployed Redis and pgAdmin on Azure File Share and wrote Bash backup scripts with real-time Telegram notifications.</li>
-    <li><b>Cost optimization:</b> Removed unattached disks and idle VMs, and built a daily Azure Cost Management alert (Logic App → Telegram).</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="job-head"><span>GoFaster for Innovative Solutions</span><span>Jan 2024 – Jan 2025</span></div>
-  <div class="job-title">System Security Engineer · on-site at National Bank of Egypt (May – Jul 2024)</div>
-  <ul>
-    <li>Implemented Kaspersky Endpoint Security (on-premise and cloud) for multiple clients and supported SanerNow patch management during a bank-wide rollout.</li>
-    <li>Resolved console, agent-connectivity and policy issues, and delivered technical training on endpoint protection.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="job-head"><span>WAVZ for Digital Transformation</span><span>Sep 2022 – Jan 2024</span></div>
-  <div class="job-title">System Administrator</div>
-  <ul>
-    <li>Monitored large-scale infrastructure with BMC TrueSight and handled L1 tickets in Remedy with SLA adherence.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="job-head"><span>Horizon Techs</span><span>Nov 2021 – Aug 2022</span></div>
-  <div class="job-title">Linux System Engineer</div>
-  <ul>
-    <li>Administered 5–15 Ubuntu / CentOS web-hosting servers in 24/7 shifts with cPanel, Cloudflare and Proxmox; ran backups and Zabbix monitoring.</li>
-  </ul>
-</div>
-
-<h2>Technical Skills</h2>
-<div class="grid">
-  <div><b>Kubernetes:</b> Helm, helmfile, AKS, k3s, MetalLB, Docker, Podman, CRI-O</div>
-  <div><b>Security &amp; identity:</b> HashiCorp Vault, Keycloak, Trivy, Kaspersky</div>
-  <div><b>Gateway &amp; messaging:</b> Apache APISIX, Nginx, NATS JetStream, RabbitMQ</div>
-  <div><b>Observability:</b> Prometheus, Grafana, Loki, VPA / Goldilocks, Zabbix, Nagios</div>
-  <div><b>CI/CD &amp; GitOps:</b> Jenkins, GitHub Actions, Azure DevOps, Bitbucket, Argo CD</div>
-  <div><b>Cloud &amp; IaC:</b> Azure (AKS, File Share, Logic Apps, Cost Mgmt), Terraform</div>
-  <div><b>Linux &amp; scripting:</b> Ubuntu, CentOS, Bash, Python, Vagrant, Proxmox</div>
-  <div><b>Databases:</b> PostgreSQL, Redis, MySQL</div>
-</div>
-
-<h2>Projects</h2>
+<div class="job-head"><span>Contellect Technologies Inc.</span><span>Nov 2026 – Present</span></div>
+<div class="job-title">Mid-Level DevOps Engineer</div>
 <ul>
-  <li><b><a href="https://github.com/AbdullahDawii/Hivebox">HiveBox</a>:</b> End-to-end platform — Flask API, Jenkins CI, Helm + Kustomize, Argo CD, cert-manager, Kyverno, and an AI log analyzer (IsolationForest on Loki logs) alerting to Telegram.</li>
-  <li><b><a href="https://github.com/AbdullahDawii/k8s-ha-cluster-crio">HA Kubernetes with CRI-O</a>:</b> 3 control-plane + 2 worker cluster with kubeadm, CRI-O and Calico.</li>
-  <li><b><a href="https://github.com/AbdullahDawii/MLOps-Engineer-AI-Infrastructure">MLOps service</a>:</b> MLflow model trained at Docker build and smoke-tested in GitHub Actions.</li>
-  <li><b>NextGen (in progress):</b> Open-source cloud-native platform on Azure — AKS modules and Helm deployments (Keycloak, PostgreSQL) with Argo CD, in a 4-person team.</li>
+  <li><b>Helm Chart Ownership:</b> Maintain the platform's Helm chart for a multi-service microservices product (templates, per-environment values, and feature flags), deployed to Dev, QC, and Prod with helmfile.</li>
+  <li><b>Chart Engineering:</b> Put optional components behind enabled flags, added resource tiers in chart values sized from real usage (VPA/Goldilocks), and shipped Grafana dashboards as code through a sidecar.</li>
+  <li><b>Secure Releases:</b> Removed credentials from chart values and moved them to HashiCorp Vault, so every release is secret-free and fully reviewable in Git.</li>
+  <li><b>Release Flow:</b> Rolled out version upgrades across 20 services through small, reviewable chart PRs, catching render bugs before they reached production.</li>
+  <li><b>Platform Builds:</b> Rebuilt the Dev cluster and stood up a new QC environment from scratch with Helm: k3s, MetalLB, APISIX, Keycloak, NATS JetStream, Loki, and Prometheus.</li>
 </ul>
 
-<h2>Certifications &amp; Education</h2>
-<p>Microsoft Azure Administrator Associate (AZ-104) · AZ-400 (in progress) · eCTHPv2 · eCMAP ·
-Kaspersky certifications · B.Sc. Computer Science, El Shorouk Academy (2021)</p>
+<div class="job-head"><span>Incube</span><span>Jan 2025 – Oct 2026</span></div>
+<div class="job-title">DevOps Engineer</div>
+<ul>
+  <li><b>Infrastructure and Orchestration:</b> Manage AKS clusters running Docker-based workloads, deploying 10 to 30 workloads and handling pod troubleshooting and resource scaling.</li>
+  <li><b>CI/CD and Automation:</b> Maintain Jenkins pipelines of 5 to 8 stages that deploy with Helm to 3 environments (Dev/Staging/Prod), with Trivy image scanning for container vulnerability management.</li>
+  <li><b>Version Control:</b> Work in a private Git repository using branches, with every change code-reviewed before merge.</li>
+  <li><b>Observability:</b> Operate a Prometheus, Grafana, and Loki monitoring stack with Slack-integrated alerting, log analysis, and BlackBox exporter probing.</li>
+  <li><b>Storage and Backup:</b> Deployed Redis and pgAdmin on Azure File Share persistent storage and wrote Bash backup scripts for Dev/Staging/Prod data with real-time Telegram notifications.</li>
+  <li><b>Cost Optimization:</b> Resolved cost inefficiencies (unattached disks, idle VMs) during a high-traffic period and built a daily Azure Cost Management alert (Logic App to Telegram) that catches anomalies faster than monthly reporting.</li>
+</ul>
+
+<div class="job-head"><span>National Bank of Egypt (NBE)</span><span>May 2024 – Jul 2024</span></div>
+<div class="job-title">On-site Engineer (via GoFaster for Innovative Solutions)</div>
+<ul>
+  <li><b>Project:</b> Worked on SanerNow patch management during its bank-wide deployment.</li>
+  <li><b>On-site Work:</b> Worked alongside the project team on-site in a high-compliance banking environment.</li>
+</ul>
+
+<div class="job-head"><span>GoFaster for Innovative Solutions</span><span>Jan 2024 – Jan 2025</span></div>
+<div class="job-title">System Security Engineer</div>
+<ul>
+  <li><b>Endpoint Security Deployment:</b> Implemented and configured Kaspersky Endpoint Security (on-premise and cloud) for multiple clients, ensuring full infrastructure protection.</li>
+  <li><b>Technical Troubleshooting:</b> Resolved issues related to antivirus management consoles, agent connectivity, and security policy enforcement.</li>
+  <li><b>Client Consultation:</b> Delivered technical presentations and training sessions on security features and endpoint protection best practices.</li>
+</ul>
+
+<div class="job-head"><span>WAVZ for Digital Transformation</span><span>Sep 2022 – Jan 2024</span></div>
+<div class="job-title">System Administrator</div>
+<ul>
+  <li><b>Infrastructure Monitoring:</b> Monitored large-scale infrastructure using BMC TrueSight and managed service requests via Remedy.</li>
+  <li><b>Incident Management:</b> Handled L1 technical tickets, ensuring timely resolution and SLA adherence for public and private sector clients.</li>
+</ul>
+
+<div class="job-head"><span>Horizon Techs</span><span>Nov 2021 – Aug 2022</span></div>
+<div class="job-title">Linux System Engineer</div>
+<ul>
+  <li><b>Server Administration:</b> Administered 5 to 15 Linux servers (Ubuntu, CentOS) for web hosting in a 24/7 shift rotation, using cPanel, Cloudflare, and Proxmox.</li>
+  <li><b>Backup and Monitoring:</b> Ran routine server backups and monitored performance with Zabbix to maximize client website uptime.</li>
+</ul>
+</section>
+
+<section>
+<h2>TECHNICAL SKILLS</h2>
+<ul>
+  <li><b>Linux and Scripting:</b> Ubuntu, CentOS, Bash, Nginx, Vagrant, Proxmox</li>
+  <li><b>Monitoring:</b> Prometheus, Grafana, Loki, BlackBox Exporter, Zabbix, Nagios, BMC TrueSight, PagerDuty, Robusta</li>
+  <li><b>CI/CD and Version Control:</b> Jenkins, Azure DevOps, Git, Argo CD (GitOps)</li>
+  <li><b>Kubernetes and Containers:</b> AKS, Kubernetes, Helm, Docker, Podman, Docker Compose, CRI-O</li>
+  <li><b>Databases and Security:</b> PostgreSQL, Redis, MySQL, pgAdmin, Trivy, Kaspersky, SanerNow</li>
+  <li><b>Cloud:</b> Azure, AKS, Azure File Share, Logic Apps, Azure Monitor, Azure Cost Management</li>
+</ul>
+</section>
+
+<section>
+<h2>TECHNICAL PROJECTS</h2>
+<ul>
+  <li><b>NextGen, Open-Source Cloud-Native Enterprise Platform (In Progress):</b> <i>Challenge:</i> Scale a cloud-native Azure platform to enterprise best practices. <i>Action:</i> Built AKS modules and Helm deployments (Keycloak, PostgreSQL) and deployed with Argo CD (GitOps) in a 4-person team under a Principal Solution Architect. <i>Result:</i> Turned requirements into Helm/Kubernetes implementations; joined architecture design reviews.</li>
+  <li><b>HiveBox:</b> PagerDuty, Robusta.</li>
+  <li><b>High-Availability Kubernetes Cluster with CRI-O:</b> <i>Challenge:</i> Simulate a secure, production-ready environment for enterprise apps. <i>Action:</i> Migrated the runtime to CRI-O, deployed with Helm, and built HA across multiple clusters. <i>Result:</i> Fewer single points of failure during updates.</li>
+  <li><b>VProfile, Multi-VM Development Environment:</b> <i>Challenge:</i> Local setups differed from the multi-tier production stack (Nginx, Tomcat, MySQL). <i>Action:</i> Automated the stack with Vagrant, VirtualBox, and Bash provisioning. <i>Result:</i> Reproducible environment with single-command provisioning.</li>
+  <li><b>Microservices Orchestration with Docker Compose:</b> <i>Challenge:</i> Manual testing of interdependent microservices caused config errors and slow cycles. <i>Action:</i> Built a Compose workflow with health checks and service discovery. <i>Result:</i> Instant stack spin-up and self-healing containers.</li>
+</ul>
+</section>
+
+<section>
+<h2>LICENSES &amp; CERTIFICATIONS</h2>
+<ul>
+  <li>Microsoft Azure Administrator Associate (AZ-104) | Microsoft | Completed</li>
+  <li>Kubernetes Mastery, KodeKloud DevOps Path | KodeKloud | Completed</li>
+  <li>Scrum Framework Training | Scrum-on | Completed</li>
+  <li>Technical Mentorship Program: Cloud-Native Architecture, XaaS, Enterprise DevOps | Led by a Principal Solution Architect</li>
+</ul>
+</section>
+
+<section>
+<h2>EDUCATION</h2>
+<div class="job-head"><span>El Shorouk Academy | Bachelor of Science in Computer Science</span><span>2016 – 2021</span></div>
+</section>
+
+<section>
+<h2>LANGUAGES</h2>
+<ul class="cols">
+  <li>Arabic: Native</li>
+  <li>English: Technical Proficiency</li>
+</ul>
+</section>
 
 </body>
 </html>
